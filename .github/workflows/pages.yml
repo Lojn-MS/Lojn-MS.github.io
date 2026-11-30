@@ -24,6 +24,7 @@ jobs:
           mkdir -p public
           unzip -oq /tmp/portfolio.zip -d public
           cp index.html public/index.html
+          cp assets/favicon-m.png public/assets/favicon-m.png
           test -f public/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

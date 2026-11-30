@@ -22,7 +22,7 @@ jobs:
         run: |
           cat package/site.part-* > /tmp/portfolio.zip
           mkdir -p public
-          unzip -q /tmp/portfolio.zip -d public
+          unzip -oq /tmp/portfolio.zip -d public
           test -f public/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
